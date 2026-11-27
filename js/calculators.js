@@ -1,7 +1,7 @@
 window.LiftCalc = {
   clamp(value, min, max) { return Math.min(max, Math.max(min, Number(value) || 0)); },
   carArea(widthMm, depthMm) { return (widthMm * depthMm) / 1e6; },
-  occupancy(capacityKg, assumedPersonKg = 75, loadingFactor = 0.8) {
+  occupancy(capacityKg, assumedPersonKg = 75, loadingFactor = 1) {
     return capacityKg / assumedPersonKg * loadingFactor;
   },
   travelTime(distanceM, speedMps) { return speedMps > 0 ? distanceM / speedMps : 0; },
